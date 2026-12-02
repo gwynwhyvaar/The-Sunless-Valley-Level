@@ -1034,8 +1034,7 @@ ModelImporter:
     hasTranslationDoF: 0
     hasExtraRoot: 1
     skeletonHasParents: 1
-  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 5958d20394757cd4092feaf67ab80b97,
-    type: 3}
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 5958d20394757cd4092feaf67ab80b97, type: 3}
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 3
   humanoidOversampling: 1
@@ -1051,6 +1050,6 @@ AssetOrigin:
   serializedVersion: 1
   productId: 291284
   packageName: MC Sample - Believable 3D Animations by MoCap Central
-  packageVersion: 1.2.0
+  packageVersion: 1.2.1
   assetPath: Assets/MoCapCentral/MC_Sample/Animations/Idle/MCU_am_Stand_LookAt_05_PointRHand.FBX
-  uploadId: 835434
+  uploadId: 896658
